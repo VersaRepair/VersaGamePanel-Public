@@ -79,3 +79,7 @@ If it makes hosting a game server easier for another person, another group of fr
 
 — **Zackary Nortley**\
 Founder, VersaRepair
+
+## Support Development
+
+If you find this project useful and would like to support continued independent development, you can [buy me a coffee](https://buymeacoffee.com/endlessdev). Support is entirely optional.
